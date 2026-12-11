@@ -35,8 +35,8 @@ The same three-second stationary hero sample counted full world-canvas fills bef
 
 | Viewport | Original world fills | Revised world fills | Revised eye redraws |
 | --- | ---: | ---: | ---: |
-| 1440×900 | 90 | 0 | 33 |
-| 390×844 | 91 | 0 | 36 |
+| 1440×900 | 90 | 0 | 35 |
+| 390×844 | 91 | 0 | 34 |
 
 These counts measure canvas work in a single headless sample. They do not establish a device frame rate, battery saving or memory guarantee. No sustained hardware FPS or long-duration heap profile was recorded.
 
@@ -59,7 +59,7 @@ HTTP GET checks followed redirects. All seven selected repository pages, the Git
 ## Files and limitations
 
 - Modified `index.html`, `spatial.css`, `flight.js`, `build.js`, `classic.html`, `assets/favicon.svg` and `README.md`. The archived `reload.html` has a corrected RepoSense source link. Updated legacy checks in `tests/check.mjs`, `tests/projects.mjs` and `tests/effects.mjs`.
-- Added `js/app.js`, `js/content.js`, `js/filesystem.js`, `js/terminal.js`, `js/tools.js`, `js/watcher.js`, `data/library.js`, `data/now.js`, `tests/spatial.py`, `404.html`, `robots.txt`, `sitemap.xml`, `assets/social.png`, `assets/touch.png`, and this verification report.
+- Added `js/app.js`, `js/content.js`, `js/filesystem.js`, `js/terminal.js`, `js/tools.js`, `js/watcher.js`, `data/library.js`, `data/now.js`, `tests/spatial.py`, `404.html`, `robots.txt`, `sitemap.xml`, `assets/social.png`, `assets/touch.png`, `favicon.ico`, and this verification report.
 - Added four local fonts in `assets/fonts/` with matching license files for JetBrains Mono, VT323, Libre Baskerville and Inter. `CNAME` and existing media files are unchanged.
 - The résumé PDF and public writing were absent. The résumé action explains how to request a copy and the writing categories are empty. The maintenance guide covers enabling both. NOW.TXT summarizes existing public roles, studies and projects with an editorial date of 11 December 2026. Review it before release.
 - Several awards have no verified month or year. They appear without invented dates. No unverified private experiments or project simulations were included.
