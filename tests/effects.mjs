@@ -11,6 +11,6 @@ events.pointerdown({isTrusted:true});await tick();await events['portfolio:sound'
 await events['portfolio:sound']({detail:'close'});assert(sources[0].stopped);assert(sources[1].started);assert(urls.includes('assets/menu-select.wav'));assert(!urls.includes('assets/menu-close.wav'));
 music.muted=true;events.click({target:{closest:()=>true}});assert(sources[1].stopped);await events['portfolio:sound']({detail:'select'});assert.equal(sources.length,2);
 console.log('PASS: WebAudio effects mix without touching BGM, close maps to select, gesture gating and global mute.');
-const html=await readFile(new URL('../index.html',import.meta.url),'utf8');
+const html=await readFile(new URL('../reload.html',import.meta.url),'utf8');
 assert.equal((html.match(/class="vinyl-control"/g)||[]).length,1);
 assert(!html.includes('id="sound-close"'));

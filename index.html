@@ -1,17 +1,493 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Siddharth Madhavan: computer science, AI, systems and experiments."><title>Siddharth Madhavan: Spatial Portfolio</title><meta name="theme-color" content="#020704"><link rel="stylesheet" href="spatial.css?v=perf-1"><script src="flight.js?v=perf-1" defer></script><script src="build.js?v=perf-1" defer></script></head>
-<body><script>history.scrollRestoration="manual";document.documentElement.dataset.initialHash=location.hash;if(location.hash)history.replaceState(null,"",location.pathname+location.search);if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&(!document.documentElement.dataset.initialHash||document.documentElement.dataset.initialHash==="#home"))document.body.classList.add("assembling");</script><header class="hud"><nav aria-label="Explore portfolio"><a href="#home">Home</a><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav><div class="mode" role="group" aria-label="Display mode"><button id="spatial" aria-label="Spatial mode" aria-pressed="true" title="Spatial mode"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg></button><button id="classic" aria-label="Classic mode" aria-pressed="false" title="Classic mode"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M6 10v11h5v-7h3v7h4V10"/></svg></button></div></header>
-<main id="flight"><div class="stage"><canvas id="world" aria-hidden="true"></canvas><div class="vignette"></div><div class="topline"><span>SIDDOS 1.0  /  PORTFOLIO.EXE</span><span id="coords">Z 0000</span></div><div id="deck" class="deck">
-<article id="home" class="scene hero" data-theme="cyan"><h1>Siddharth<br>Madhavan<span>.</span></h1><p class="lead">Building at the intersection of<br class="desktop"> <strong>AI, systems and curiosity.</strong></p><a class="cta" href="#work">Explore the work <span>↓</span></a></article>
-<article id="work" class="scene project with-image" data-theme="violet"><p class="kicker">02 / SELECTED WORK</p><h2>Unveil<span>.</span></h2><p class="category">MACHINE LEARNING / BIAS AUDITING</p><p>A tool for looking beyond aggregate model performance, comparing errors across groups to uncover where mistakes land unevenly.</p><p class="meta">Google AI Solution Challenge</p><div class="links"><a href="https://github.com/Hackathons-ULT/unveil" class="cta" target="_blank" rel="noopener">Source</a><a href="#grid-x" class="cta">Next project <span>↓</span></a></div><figure class="app-shot"><img src="project-media/unveil.webp" alt="Unveil sample audit dashboard, showing fairness metrics and group comparisons"><figcaption>UNVEIL / SAMPLE AUDIT</figcaption></figure></article>
-<article id="grid-x" class="scene project" data-theme="lime"><p class="kicker">03 / SELECTED WORK</p><h2>Grid X<span>.</span></h2><p class="category">SYSTEMS / DISTRIBUTED COMPUTING</p><p>A distributed resource mesh exploring how separate machines can share computing resources.</p><p class="meta">Fourth place · Code INIT</p><div class="links"><a href="https://github.com/Hackathons-ULT/the-grid-x" class="cta" target="_blank" rel="noopener">Source</a><a href="#chip8" class="cta">Next project <span>↓</span></a></div></article>
-<article id="chip8" class="scene project" data-theme="orange"><p class="kicker">04 / SELECTED WORK</p><h2>Chip-8<br>Emulator<span>.</span></h2><p class="category">SYSTEMS / EMULATION</p><p>An implementation of the CHIP-8 virtual machine, covering instruction decoding, graphics, timers and input.</p><p class="meta">TatHack finalist</p><a href="#meditrack" class="cta">Next project <span>↓</span></a></article>
-<article id="meditrack" class="scene project" data-theme="blue"><p class="kicker">05 / SELECTED WORK</p><h2>MediTrack<br>AI<span>.</span></h2><p class="category">APPLIED AI / MEDICAL TIMELINES</p><p>A project built with Flask and Qdrant to organize medical records into a chronological timeline.</p><p class="meta">Shortlisted · Convolve 4.0</p><div class="links"><a href="https://github.com/Hackathons-ULT/meditrack" class="cta" target="_blank" rel="noopener">Source</a><a href="#vendorhub" class="cta">Next project <span>↓</span></a></div></article>
-<article id="vendorhub" class="scene project with-image"><p class="kicker">06 / SELECTED WORK</p><h2>VendorHub<span>.</span></h2><p class="category">FULL STACK / E-COMMERCE</p><p>Team-built hyperlocal marketplace with buyer, vendor and admin portals. I contributed authentication, API integration and state management.</p><p class="meta">Top 23 of ~400 teams · DevFusion 2.0</p><div class="links"><a class="cta" href="https://github.com/Hackathons-ULT/fused-into-development" target="_blank" rel="noopener">Source</a><a class="cta" href="#inboxzero">Next project <span>↓</span></a></div><figure class="app-shot"><img src="project-media/vendorhub.webp" alt="VendorHub's public buyer storefront"><figcaption>VENDORHUB / STOREFRONT</figcaption></figure></article>
-<article id="inboxzero" class="scene project with-image"><p class="kicker">07 / SELECTED WORK</p><h2>InboxZero<br>AI<span>.</span></h2><p class="category">AI / BROWSER EXTENSION</p><p>A team-built Chrome extension that summarizes email, classifies messages and scores potential spam directly inside Gmail.</p><p class="meta">AZ Chrome Extension Hackathon</p><div class="links"><a class="cta" href="https://github.com/Hackathons-ULT/inbox-zero" target="_blank" rel="noopener">Source</a><a class="cta" href="#reposense">Next project <span>↓</span></a></div><figure class="app-shot"><img src="project-media/inboxzero.webp" alt="InboxZero's actual Gmail summary, category and spam score panels"><figcaption>INBOXZERO / EXTENSION UI</figcaption></figure></article>
-<article id="reposense" class="scene project"><p class="kicker">08 / SELECTED WORK</p><h2>RepoSense<span>.</span></h2><p class="category">DEVELOPER TOOLS / AI</p><p>A team-built VS Code extension for codebase health reports and dependency visualization, with IBM watsonx agents. I contributed deployment, backend configuration and integration fixes.</p><p class="meta">IBM Bob Hackathon 2026</p><div class="links"><a class="cta" href="https://github.com/Hackathons-ULT/bits-and-bobs" target="_blank" rel="noopener">Source</a><a class="cta" href="#about">About <span>↓</span></a></div></article>
-<article id="about" class="scene" data-theme="cyan"><p class="kicker">09 / THE PERSON</p><h2>Always<br>curious<span>.</span></h2><p>I study computer science at NIT Calicut and data science through IIT Madras. I build AI and software systems, and help students get hands-on with AI.</p><p class="meta">B.Tech · NIT Calicut · Aug 2025 – Present<br>BS Data Science &amp; Applications · IIT Madras · May 2025 – Present</p><a class="cta" href="#experience">Experience <span>↓</span></a></article>
-<article id="experience" class="scene experience" data-theme="lime"><p class="kicker">10 / EXPERIENCE &amp; LEADERSHIP</p><h2>Experience<span>.</span></h2><div class="role-list"><div class="role"><strong>BFSI / AI &amp; ML Intern · JMR Infotech</strong><span>DEC 2026 – PRESENT</span></div><div class="role"><strong>Campus Lead · OpenAI Student Collective</strong><span>SEP 2026 – PRESENT</span><small>Organizing hands-on AI workshops and community sessions at NITC.</small></div><div class="role"><strong>Ethics &amp; Elections Secretary · IIT Madras BS</strong><span>JUN 2026 – PRESENT</span><small>Led House Council elections, from nominations through results.</small></div><div class="role"><strong>Founding Engineer · Cultz</strong><span>JUL – OCT 2026</span><small>Led a six-member engineering team building React, Swift and Python products.</small></div></div><a class="cta" href="#contact">Get in touch <span>↓</span></a></article>
-<article id="contact" class="scene" data-theme="violet"><p class="kicker">11 / CONTACT</p><h2>Let's<br>talk<span>.</span></h2><p>For projects, research, or just a good conversation.</p><div class="links"><a class="cta" href="mailto:siddharth.madhavan2007@gmail.com">Email</a><a class="cta" href="https://github.com/SiddharthMadhavan" target="_blank" rel="noopener">GitHub</a><a class="cta" href="https://www.linkedin.com/in/siddharth-madhavan-900544212/" target="_blank" rel="noopener">LinkedIn</a><a class="cta" href="#home">Back to start</a></div></article>
-</div><aside class="rail" aria-label="Journey chapters"><span id="chapter">01 / 11</span><div id="steps"></div></aside></div><div class="track" aria-hidden="true"></div></main><div id="build-overlay" hidden><canvas id="build-canvas" aria-hidden="true"></canvas><div class="build-status" role="status" aria-live="polite"><span class="build-signal"></span><span id="build-label">BUILDING PORTFOLIO</span><span id="build-count">00%</span><div class="build-progress"><i id="build-bar"></i></div></div></div>
-<section id="classic-view" hidden><a href="https://siddharthmadhavan.tech/classic.html" target="_blank" rel="noopener" class="classic-link">Open original portfolio</a><iframe id="classic-frame" title="Original classic portfolio"></iframe></section><noscript><style>.scene{position:relative!important;opacity:1!important;visibility:visible!important;transform:none!important;pointer-events:auto!important}.stage{height:auto;position:static}.deck{position:relative}.track,.rail,.bottomline,#world,.vignette{display:none!important}</style></noscript></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,interactive-widget=resizes-content"
+    />
+    <title>Siddharth Madhavan | SiddOS 2.0 · AI, systems and software</title>
+    <meta
+      name="description"
+      content="Explore Siddharth Madhavan’s projects in AI, distributed computing and emulation, experience, education and contact details in a spatial ASCII portfolio."
+    />
+    <meta name="theme-color" content="#010502" />
+    <link rel="canonical" href="https://siddharthmadhavan.tech/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Siddharth Madhavan | SiddOS 2.0" />
+    <meta property="og:url" content="https://siddharthmadhavan.tech/" />
+    <meta
+      property="og:description"
+      content="An interactive ASCII portfolio of AI, systems and software projects."
+    />
+    <meta property="og:image" content="https://siddharthmadhavan.tech/assets/social.png" />
+    <meta
+      property="og:image:alt"
+      content="Siddharth Madhavan and an eye drawn in green ASCII characters"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="apple-touch-icon" href="assets/touch.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Siddharth Madhavan",
+        "url": "https://siddharthmadhavan.tech/",
+        "sameAs": [
+          "https://github.com/SiddharthMadhavan",
+          "https://www.linkedin.com/in/siddharth-madhavan-900544212/"
+        ]
+      }
+    </script>
+    <link rel="preload" href="assets/fonts/mono.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="spatial.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <script>
+      history.scrollRestoration = "manual";
+      document.documentElement.dataset.initialHash = location.hash;
+      if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+      if (
+        !document.documentElement.dataset.initialHash &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        document.body.classList.add("assembling");
+        window.earlySkip = function early(e) {
+          if (e.key === "Escape") {
+            document.body.classList.remove("assembling");
+            window.removeEventListener("keydown", early, true);
+          }
+        };
+        window.addEventListener("keydown", window.earlySkip, true);
+        setTimeout(() => {
+          if (!document.body.classList.contains("ready")) document.body.classList.remove("assembling");
+        }, 8000);
+      }
+    </script>
+    <a class="skip" href="#flight">Skip to content</a>
+    <header class="hud">
+      <a href="#home" class="brand"
+        ><img src="assets/favicon.svg" width="42" height="36" alt="" />SiddOS <span>2.0</span></a
+      >
+      <nav aria-label="Explore portfolio">
+        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a
+        ><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="tools">
+        <button data-tool="find" aria-label="Find Ctrl K · Search portfolio">
+          <span aria-hidden="true">/</span> Find <kbd>Ctrl K</kbd></button
+        ><button data-tool="system" aria-label="System menu">
+          System <span aria-hidden="true">▾</span>
+        </button>
+      </div>
+    </header>
+    <noscript><a href="classic.html">Open the full classic portfolio →</a></noscript>
+    <main id="flight" tabindex="-1">
+      <h1 class="sr" id="site-title" hidden>Siddharth Madhavan · Portfolio</h1>
+      <div class="stage">
+        <canvas id="world" aria-hidden="true"></canvas>
+        <div class="vignette"></div>
+        <div id="deck" class="deck">
+          <article id="home" class="scene hero" data-file="HOME.EXE">
+            <div class="intro">
+              <h1>
+                Siddharth <br /><span>Madhavan<span class="cursor" aria-hidden="true"></span></span>
+              </h1>
+              <p class="lead">
+                I build things to understand how they work. <br />Sometimes, I break them for the same
+                reason.
+              </p>
+              <div class="bio">
+                <p>B.Tech CSE @ NIT Calicut</p>
+                <p>BS Data Science @ IIT Madras</p>
+              </div>
+              <div class="links">
+                <a class="cta primary" href="#projects"
+                  >Explore work <span aria-hidden="true">→</span></a
+                ><a class="cta" href="#resume">Resume</a
+                ><button class="cta" data-tool="terminal">
+                  <span aria-hidden="true">&gt;_</span> Terminal
+                </button>
+              </div>
+            </div>
+            <figure class="watcher" aria-hidden="true">
+              <canvas id="eye"></canvas>
+              <figcaption>FIG. 01 &nbsp; / &nbsp; THE WATCHER</figcaption>
+            </figure>
+          </article>
+          <noscript><div id="projects"></div></noscript>
+          <article
+            id="unveil"
+            class="scene project"
+            data-category="Machine learning / Bias auditing"
+            data-event="Google AI Solution Challenge"
+          >
+            <h2>Unveil</h2>
+            <p>
+              A model can look accurate overall and still fail one group more often. Unveil compares
+              those errors across groups.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                The audit identifies sensitive columns, checks for proxy features and compares group
+                fairness metrics. Counterfactual tests ask how a prediction changes when a sensitive
+                attribute changes.
+              </p>
+              <p>
+                I built the audit pipeline, including sensitive attribute detection, disparate impact
+                measurement and proxy identification.
+              </p>
+              <p>Stack · Python, FastAPI, pandas, Gemini, React</p>
+            </details>
+            <a class="source" href="https://github.com/Hackathons-ULT/unveil">Source</a>
+            <a class="live" href="https://unveil-201cc.web.app/">Live</a>
+            <img
+              src="project-media/unveil.webp"
+              alt="Unveil sample audit with fairness metrics and group comparisons"
+              width="746"
+              height="600"
+              loading="lazy"
+            />
+          </article>
+          <article
+            id="grid-x"
+            class="scene project"
+            data-category="Systems / Distributed computing"
+            data-event="Code INIT · NIT Calicut"
+          >
+            <h2>Grid X</h2>
+            <p>
+              A distributed computing mesh that lets machines on a local network share the work of
+              running Python jobs.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                A coordinator assigns jobs to available workers. Each worker runs its job in an isolated
+                Docker container. A heartbeat lets the coordinator detect when a worker drops offline.
+              </p>
+              <p>
+                I built the desktop interface and connected it to the coordinator using WebSockets and
+                REST.
+              </p>
+              <p>Stack · Python, Docker, REST, WebSockets</p>
+            </details>
+            <a class="source" href="https://github.com/Hackathons-ULT/the-grid-x">Source</a>
+          </article>
+          <article
+            id="chip-8"
+            class="scene project"
+            data-category="Systems / Emulation"
+            data-event="TatHack"
+          >
+            <h2>CHIP-8 Emulator</h2>
+            <p>
+              A CHIP-8 virtual machine with instruction decoding, graphics, timers and input, extended
+              with two-player Pong over LAN.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                I extended the TatHack-Tathva starter with host and join menus, TCP networking and
+                automated network and interface tests.
+              </p>
+              <p>
+                The README retains the original warning about defects in the hackathon starter. The main
+                branch also contains the LAN extension in src/lan_game.cpp, src/network.cpp and tests/.
+                The link points to that submission, with no claim that every starter defect is fixed.
+              </p>
+              <p>Stack · C++, SDL2, TCP</p>
+            </details>
+            <a class="source" href="https://github.com/SiddharthMadhavan/chip8-emulator">Source</a>
+          </article>
+          <article
+            id="meditrack"
+            class="scene project"
+            data-category="Applied AI / Medical timelines"
+            data-event="Convolve 4.0"
+          >
+            <h2>MediTrack AI</h2>
+            <p>
+              A healthcare prototype that brings scattered medical documents and notes into a
+              chronological timeline.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                Events are associated with a patient ID and timestamp. FastEmbed turns text into
+                vectors, so a search can find related entries even when the wording differs. The Flask
+                app also supports exporting the timeline to PDF.
+              </p>
+              <p>Hackathon prototype for organizing records. No clinical validation is claimed.</p>
+              <p>Stack · Python, Flask, Qdrant, FastEmbed</p>
+            </details>
+            <a class="source" href="https://github.com/Hackathons-ULT/meditrack">Source</a>
+          </article>
+          <article
+            id="vendorhub"
+            class="scene project"
+            data-category="Full stack / E-commerce"
+            data-event="DevFusion 2.0 · IIT Bombay"
+          >
+            <h2>VendorHub</h2>
+            <p>
+              A local marketplace where buyers can find nearby products and vendors can manage stock,
+              orders and refunds.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                Our four-person team built separate buyer, vendor and admin portals. They share an API
+                for onboarding, AI-assisted search, orders and Razorpay payments.
+              </p>
+              <p>I worked on authentication, API integration, Cloudinary and state management.</p>
+              <p>Stack · React, Node.js, MongoDB, Cloudinary, Razorpay</p>
+            </details>
+            <a class="source" href="https://github.com/Hackathons-ULT/fused-into-development">Source</a>
+            <a class="live" href="https://fused-into-development.vercel.app/">Live</a>
+            <img
+              src="project-media/vendorhub.webp"
+              alt="VendorHub’s public buyer storefront"
+              width="900"
+              height="455"
+              loading="lazy"
+            />
+          </article>
+          <article
+            id="inboxzero"
+            class="scene project"
+            data-category="AI / Browser extension"
+            data-event="AZ Chrome Extension Hackathon"
+          >
+            <h2>InboxZero AI</h2>
+            <p>
+              A team-built Chrome extension that summarizes email, classifies messages and flags
+              possible spam inside Gmail.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                A content script extracts the open message and inserts a summary beside it. The
+                extension combines Gemini classification with checks for suspicious domains, phrases and
+                links. It runs without a separate application server.
+              </p>
+              <p>Stack · JavaScript, Chrome Manifest V3, Gemini</p>
+            </details>
+            <a class="source" href="https://github.com/Hackathons-ULT/inbox-zero">Source</a>
+            <img
+              src="project-media/inboxzero.webp"
+              alt="InboxZero summary, category and spam score panels in Gmail"
+              width="433"
+              height="405"
+              loading="lazy"
+            />
+          </article>
+          <article
+            id="reposense"
+            class="scene project"
+            data-category="Developer tools / AI"
+            data-event="IBM Bob Hackathon 2026"
+          >
+            <h2>RepoSense</h2>
+            <p>
+              A team-built VS Code extension that maps module dependencies and brings codebase health
+              reports into the editor.
+            </p>
+            <details>
+              <summary>README</summary>
+              <p>
+                The backend parses files and tracks analysis jobs. IBM watsonx agents help review code
+                and generate documentation. The extension renders dependency graphs with D3 and shows
+                findings alongside the source.
+              </p>
+              <p>I contributed deployment, backend configuration and integration fixes.</p>
+              <p>Stack · TypeScript, Python, FastAPI, D3.js, IBM watsonx</p>
+            </details>
+            <a class="source" href="https://github.com/Hackathons-ULT/bits-and-bobs">Source</a>
+          </article>
+          <article id="about" data-file="ABOUT.TXT" class="scene">
+            <h2>Always curious.</h2>
+            <p id="profile">
+              I study computer science at NIT Calicut and data science through IIT Madras. I build AI
+              and software systems, and help students get hands-on with AI.
+            </p>
+            <div id="education">
+              <p>
+                B.Tech Computer Science and Engineering · NIT Calicut<br />Aug 2025 – Present · Expected
+                Aug 2029
+              </p>
+              <p>
+                BS Data Science and Applications · IIT Madras (online)<br />May 2025 – Present ·
+                Expected Dec 2029
+              </p>
+            </div>
+            <p id="skills">
+              Python, C, SQL, JavaScript, Git, MySQL, Qdrant, Swift, React, Docker, WebSockets and REST
+            </p>
+            <div class="links">
+              <a href="#experience">Experience</a><a href="classic.html#coursework">Coursework ↗</a>
+            </div>
+          </article>
+          <article id="experience" class="scene" data-file="EXPERIENCE.LOG">
+            <h2>Experience</h2>
+            <details>
+              <summary>
+                <b>JMR Infotech</b> · BFSI / AI &amp; ML Intern <time>Dec 2026 – Present</time>
+              </summary>
+              <p>Kozhikode, Kerala · Banking, financial services and insurance.</p>
+            </details>
+            <details>
+              <summary>
+                <b>OpenAI Student Collective</b> · Campus Lead <time>Sep 2026 – Present</time>
+              </summary>
+              <p>
+                Selected as one of 100 Campus Leads in India for the inaugural cohort. I organize
+                hands-on AI workshops, community sessions and student initiatives at NIT Calicut.
+              </p>
+            </details>
+            <details>
+              <summary>
+                <b>IIT Madras BS</b> · Ethics &amp; Elections Secretary <time>Jun 2026 – Present</time>
+              </summary>
+              <p>
+                On the Student Executive Council, I managed House Council elections from nominations and
+                vetting through campaigning, voting and results. I handled candidate questions across
+                approximately 100 nominations, 50 accepted candidates and 3,000 votes.
+              </p>
+            </details>
+            <details>
+              <summary><b>Cultz</b> · Founding Engineer <time>Jul – Oct 2026</time></summary>
+              <p>
+                I led a six-member engineering team in Kozhikode building React, Swift and Python
+                products. I took features from design through testing and deployment and resolved
+                production issues.
+              </p>
+            </details>
+          </article>
+          <article id="achievements" class="scene" data-file="ACHIEVEMENTS.LOG">
+            <h2>Achievements</h2>
+            <ul class="records">
+              <li>
+                <span>Selected</span
+                ><a href="#experience"
+                  >OpenAI Student Collective · 1 of 100 leads in India from ~10,000 applicants</a
+                ><time>Sep 2026</time>
+              </li>
+              <li>
+                <span>Placement</span><a href="#grid-x">Grid X · Fourth place at Code INIT</a
+                ><time>2026</time>
+              </li>
+              <li>
+                <span>Placement</span
+                ><a href="#vendorhub">VendorHub · Top 23 of ~400 teams at DevFusion 2.0</a
+                ><time>May 2026</time>
+              </li>
+              <li>
+                <span>Finalist</span
+                ><a href="#chip-8">CHIP-8 · TatHack finalist, top 27 of ~250 teams</a>
+              </li>
+              <li>
+                <span>Shortlisted</span
+                ><a href="#meditrack">MediTrack AI · Second round of Convolve 4.0</a>
+              </li>
+              <li><span>Winner</span>nitc CTF · First place</li>
+              <li><span>Placement</span>NullPointer CTF · Second place</li>
+            </ul>
+          </article>
+          <article id="lab" class="scene" data-file="LAB/">
+            <h2>Lab</h2>
+            <p>Experiments from the project archive.</p>
+            <div class="lab-entry">
+              <a href="https://github.com/SiddharthMadhavan/vredefort">VredeFort</a
+              ><span>Experimental</span>
+              <p>
+                A collaborative simulation of Bengaluru’s road network, exploring traffic and access to
+                hospitals and fire services with Python, CustomTkinter and OpenStreetMap.
+              </p>
+            </div>
+            <div class="lab-entry">
+              <a href="https://github.com/SiddharthMadhavan/heatwatch">Thermal Watch</a
+              ><span>Prototype</span>
+              <p>
+                I led Team DedSec’s SIH prototype for reviewing NASA FIRMS thermal anomalies in an
+                industrial context. Analysts review map evidence before approving alerts. This is an
+                unvalidated prototype.
+              </p>
+            </div>
+            <a href="classic.html#projects">Full project archive ↗</a>
+          </article>
+          <article id="writings" class="scene" data-file="WRITINGS/"><h2>Writings</h2></article>
+          <article id="now" class="scene" data-file="NOW.TXT"><h2>Now</h2></article>
+          <article id="resume" class="scene" data-file="RESUME.PDF">
+            <h2>Resume</h2>
+            <p id="availability">
+              The PDF isn’t posted yet. You can read my experience and education here or request a copy
+              by email.
+            </p>
+            <div class="links">
+              <a href="#experience">Experience</a><a href="#about">Education</a
+              ><a id="request">Request a copy ↗</a>
+            </div>
+          </article>
+          <article id="contact" class="scene" data-file="CONTACT.SYS">
+            <h2>Let’s talk.</h2>
+            <p>For projects, research, or just a good conversation.</p>
+            <div class="address">
+              <a id="email" href="mailto:siddharth.madhavan2007@gmail.com"
+                >siddharth.madhavan2007@gmail.com</a
+              >
+              <button id="copy">Copy</button><span role="status" id="copied"></span>
+            </div>
+            <div class="links">
+              <a id="github" href="https://github.com/SiddharthMadhavan">GitHub ↗</a
+              ><a id="linkedin" href="https://www.linkedin.com/in/siddharth-madhavan-900544212/"
+                >LinkedIn ↗</a
+              ><a href="#home">Back to home</a>
+            </div>
+          </article>
+        </div>
+        <aside class="rail" aria-label="Journey chapters">
+          <span id="chapter"></span>
+          <div id="steps"></div>
+        </aside>
+        <button class="travel" data-next><span aria-hidden="true">↓</span> Scroll to explore</button>
+      </div>
+      <div class="track" aria-hidden="true"></div>
+    </main>
+    <footer>
+      <div>
+        <button data-tool="files"><span aria-hidden="true">[+]</span> Files</button
+        ><button data-tool="terminal">&gt;_ Terminal</button>
+      </div>
+      <span id="path"></span>
+      <div class="mode" role="group" aria-label="Display mode">
+        <button id="spatial" aria-pressed="true">Spatial</button
+        ><button id="classic" aria-pressed="false">Classic</button>
+      </div>
+      <time id="clock"></time>
+    </footer>
+    <div id="build-overlay" hidden>
+      <canvas id="build-canvas" aria-hidden="true"></canvas>
+      <div class="build-status" role="status">
+        <img src="assets/favicon.svg" alt="" width="38" height="28" />SIDDOS 2.0<span
+          id="build-label"
+        ></span
+        ><span id="build-bar" aria-hidden="true"></span><span id="build-count"></span>
+      </div>
+      <button id="skip-build">[ Skip intro / Esc ]</button>
+    </div>
+    <section id="classic-view" hidden>
+      <iframe id="classic-frame" title="Original classic portfolio"></iframe>
+    </section>
+    <dialog aria-labelledby="utility-title">
+      <header role="presentation">
+        <h2 id="utility-title"></h2>
+        <button id="dismiss" aria-label="Esc × Close">[ Esc × ]</button>
+      </header>
+      <div id="utility"></div>
+    </dialog>
+  </body>
+</html>
