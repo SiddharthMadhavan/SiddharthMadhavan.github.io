@@ -1,85 +1,27 @@
-# SiddOS 2.0
+# Last Pass
 
-Siddharth Madhavan’s spatial portfolio, built with semantic HTML, CSS, JavaScript modules and two Canvas renderers. The project runs directly on GitHub Pages. The six-agent sequence, tilted card stack, perspective grid and original classic page are preserved.
+An interactive portfolio for Siddharth Madhavan. Open `index.html` in a modern browser, or serve this folder from a static web host. No build, backend, external font requests or analytics are needed.
 
-## Run locally
+## The recording
 
-From the folder containing `index.html`, run `python3 -m http.server 3000` and visit [localhost:3000](http://localhost:3000/). Use HTTP because browsers restrict ES modules under `file://`. No build, package installation, database or API key is needed to serve the site. Preserve `CNAME` and the existing repository layout.
+SM-09 is on reserve power. During its final 90 seconds of ground contact, three stations try to copy nine projects from its recorder. This is a fictional scenario written for the portfolio. The radio dialogue is original fiction. The project and career information comes from Siddharth’s portfolio materials.
 
-The first visit to the root plays the 6.2-second build. A completed or skipped intro sets `siddos-boot` in local storage. Subsequent visits to the root use 450 ms. To repeat the build, choose System → Replay intro or run `reboot`. Deep links and reduced motion bypass the sequence. With storage disabled, the full intro can repeat.
+- The clock counts down until the transmitter crosses the horizon. **Hold** freezes the recording, **Play** resumes it, and the three rate keys change playback speed. **Replay** restarts at the current speed. After the final 12-second report, the simulation loops.
+- The angular blue switches open **Projects**, **Profile**, and **Contact**. All files are available regardless of the simulated link. In the project reader, use **Prev** and **Next** or the left and right arrow keys to switch projects. Choose **Return to orbit** or press Escape to return.
+- In **Contact**, each column of lights shows the seven ASCII bits of the character above it. Hover over a column to see its hexadecimal value. **Copy address** copies the email address. **Write email** opens your mail app. **Download PDF** saves the résumé directly.
+- The pitch, yaw and roll values are the actual angles used to draw the satellite. The transfer list doubles as a project selector. Red marks files still on board, gold marks the current transfer and green marks received files.
+- **Auto** hands off when another station has a clear advantage. Select a station by its name or meter to lock it manually. A poor choice can leave the copy incomplete. Press **Auto** to resume tracking. The ground copy remains readable.
+- The scope plots a synthetic signal whose phase error increases as reception worsens. RMS shows the root mean square of the plotted error samples. During a dropout the trace goes flat and the receiver holds the last complete packet.
+- The radio log follows the pass. **Full log** opens the messages received so far. **Sound** enables synthesized cues. The hex strip shows the latest packet of project text and its rolling CRC-16. The data stays in the browser.
+- SM-09 stops charging at 23 seconds. The signal fades and briefly drops out. After contact returns, the battery voltage falls, the gyros shut down and the receivers cross their horizons in order. The final 15 seconds turn the clock red. The last 10 trigger an emergency bulletin before the picture collapses and the ground copy reports its tally.
+- **CRT ON** adds a soft neon glow, scan lines, color bleed, moving static and horizontal tearing. The tracking image loses resolution in stages. **Hold** freezes the interference, and **CRT OFF** restores a clean display without changing the outcome. Opening a portfolio file stops the interference and reduces the blur. A reduced-motion preference starts the recording paused and disables the dynamic distortion. Playback also suspends while the tab is hidden.
 
-## Explore
+## Source
 
-| Control | Action |
-| --- | --- |
-| Wheel or swipe | Travel through the card stack. Longer cards scroll internally first. |
-| ↑ / ← / Page Up | Previous card |
-| ↓ / → / Page Down / Space | Next card when no focused control consumes the key |
-| Home / End | Home / Contact |
-| Tab / Shift+Tab | Move between interactive controls, including the skip link |
-| Enter | Follow the focused link, open a selection or submit a command |
-| Escape | Skip boot, close the current utility, or return from a project card to the overview |
-| Backtick or tilde | Launch the terminal outside a text field |
-| Ctrl+K / Cmd+K | Find a project, skill, section, command or contact |
-| Arrows inside a utility | Move among results, files or project tiles |
-| Terminal ↑ / ↓ | Previous / next command in this page session |
-| Terminal Tab | Complete commands, paths and project names |
-| Terminal Ctrl+L | Clear output |
+Replace `assets/documents/resume.pdf` to update the public résumé. The `#resume` link opens Communications. The dashboard and the version without JavaScript share a download link defined in `index.html`. Opening the unbundled `index.html` directly uses **View PDF** because browsers may ignore a download request between local files. Serve this folder over HTTP to test the public download.
 
-The System menu lists every section. Files opens the directory browser. Select a project folder and choose Open, README or a linked resource. The finder remembers up to five recent selections in session storage. No information is sent to a server by the shell.
+`records.js` contains nine project records, their verified public repository destinations and four roles. Keep the order consistent with the transfer manifest and scripted radio lines. `desk.js` handles the reader, audio, routing and controls. `pass.js` simulates the link and splits the UTF-8 bytes of each record into 96 packets. It calculates the checksum of each reconstructed record and compares it with its source. `orbit.js` draws the hardware and stations. `tube.js` simulates video noise and horizontal sync errors from the same clock. `instruments.js` renders the timer, warnings, transfer data and phase trace. `index.html`, `pass.css` and `japanese.css` hold the instrument faces and responsive layout.
 
-Direct visits support `#home`, `#projects`, `#unveil`, `#grid-x`, `#chip-8`, `#meditrack`, `#vendorhub`, `#inboxzero`, `#reposense`, `#about`, `#experience`, `#achievements`, `#lab`, `#writings`, `#now`, `#resume`, `#contact`, `#terminal` and `#classic`. Legacy aliases include `#work`, `#chip8`, `#skills`, `#current`, `#education`, `#coursework`, `#persona` and `#system`. The full coursework archive lives at `classic.html#coursework`.
+The portrait comes from the owner’s previous portfolio. The satellite geometry, receiver diagrams, display graphics, and audio cues are generated locally. Fontsource distributions of Roboto Condensed, League Gothic, Archivo Black, IBM Plex Mono and Noto Sans JP include their licenses under `assets/fonts/`.
 
-## SiddShell commands
-
-| Commands | Purpose |
-| --- | --- |
-| `help`, `whoami`, `neofetch` | Built-in reference, profile and ASCII system portrait |
-| `pwd`, `ls [path]`, `ls -la`, `tree` | Inspect the in-memory portfolio directory and UTF-8 text sizes |
-| `cd <directory>`, `cd ..`, `cd ~`, `cat <file>` | Navigate and read files with absolute or relative paths |
-| `projects`, `open <project>` | List projects or jump to a card. Try `open Grid X`. |
-| `about`, `lab`, `writing` | Visit a section |
-| `experience`, `achievements`, `education`, `skills`, `now`, `contact` | Read public records in place |
-| `resume`, `github`, `linkedin`, `email` | Open the résumé or availability notice, profiles or email client |
-| `date`, `time`, `history`, `clear` | Local date, India time, session history and clear |
-| `reboot`, `classic`, `spatial`, `exit` | Replay the intro, switch views or close the terminal |
-| `sudo`, `coffee`, `42`, `fortune`, `credits` | Small text-only extras |
-| `hint`, `solve <message>` | Optional Vigenère puzzle. Start with `ls -la` in the home directory. |
-
-A sample session is `cd projects/grid-x`, `ls -la`, `cat readme.txt`, `cd ~`, then `open chip8`. The registry only operates on portfolio data and predefined actions. It never runs commands on the host. The puzzle contains no sensitive data.
-
-## Maintain the content
-
-**New project.** Copy one `article.scene.project` in `index.html` after the last project and before About. Give it a unique lowercase URL-safe ID, `data-category` and `data-event`. Use an `h2` for the title, one short paragraph for the card, then a `details` block with a summary and technical paragraphs. End the details with a stack paragraph. Keep role attribution precise. Add only verified `a.source` and `a.live` links. For an original screenshot add a lazy image from `project-media/` with accurate width, height and alt text. Otherwise add a decorative drawing under the same ID in `js/content.js`, or use the automatic number fallback. The card, grid, rail, finder, explorer, shell and count are derived from the record. Keep the first two projects in place if you want the same build targets.
-
-**New achievement.** In `#achievements .records`, add a list item with a status span, a link such as `<a href="#grid-x">Grid X · Fourth place at Code INIT</a>` and an optional time. The first matching result after the middle dot is displayed on the project and overview. Place dated records in descending order and leave unknown dates out. Use plain text for a record with no linked project.
-
-**Experience, profile and lab.** Edit the named articles in `index.html`. Roles use native details and summary pairs. Lab entries use `.lab-entry`, a public source link, a status span and a paragraph. Only add work intended for public release. The separate `classic.html` is a preserved standalone archive including older work and coursework. Edit that archive separately only when revising its historical content.
-
-**Writing.** Edit `writings` in `data/library.js`. Add an object with `file`, `title` and `text` to the appropriate array. Use a unique uppercase filename with a .TXT extension, without a path. Plain text accepts newlines and blank lines. A JavaScript template literal can span multiple lines. Escape backticks and interpolation characters, or use a JSON-quoted string. The browser displays the text literally. Empty categories are supported.
-
-**NOW.TXT.** Edit the heading and text pairs in `data/now.js`. Change `updated` only when editing the notes. The date is editorial and never reads the visitor’s clock.
-
-**Résumé.** Place the real PDF at `assets/documents/resume.pdf`, creating the directory if necessary. Set `export const resume = "assets/documents/resume.pdf";` in `data/library.js`. To replace it later, overwrite the file at that path. Leave the value null until a public PDF is present. The current page offers experience, education and an email request.
-
-**Brand assets.** The social preview uses the live home card, grid and Watcher. `assets/favicon.svg` and `assets/touch.png` use the same eye. Update the canonical and social metadata only if the public domain changes.
-
-## Architecture and tests
-
-The index remains readable without JavaScript. `js/content.js` extracts semantic records before enhancing the articles. `js/app.js` owns routing, overlays, shortcuts and classic mode. `flight.js` projects the world and live cards. `build.js` projects the corners of actual targets with DOMMatrix. `js/watcher.js` caches glyphs, projects orbital geometry and redraws the animated eye while visible. `js/tools.js`, `js/filesystem.js` and `js/terminal.js` implement search, browsing and the shell. The spatial and classic entry points load no audio. The archived Reload page and its earlier assets are retained separately.
-
-For optional browser checks install Python Playwright and Chromium. Run the server as above, then in a second terminal run the following.
-
-```sh
-python3 -m pip install playwright
-python3 -m playwright install chromium
-python3 tests/spatial.py
-```
-
-The test runner uses a system Chromium if available, otherwise Playwright’s browser. It prints the screenshot directory. Set `SHOTS` to choose your own folder. Run individual groups with e.g. `python3 tests/spatial.py terminal sizes`. External shell destinations are intercepted so tests do not send email or require sign-in. The legacy Node checks cover the earlier interface and do not measure SiddOS.
-
-```sh
-for test in tests/*.mjs; do node "$test" || exit 1; done
-```
-
-Fonts are local Latin subsets of JetBrains Mono, VT323, Inter and Libre Baskerville via Fontsource. Their SIL Open Font Licenses are bundled under `assets/fonts/`. The original project captures and historical assets retain their existing attribution. Archived artwork is based on the owner’s supplied photos. The earlier Reload design was informed by [deltea’s menu recreation](https://github.com/deltea/p3r-pause-menu). The previous owner-supplied music and clips remain in the archive and are not claimed as original or open-licensed work.
+The canonical URL and `CNAME` retain the owner’s domain. Change both if hosting at a different URL. Opening the files publishes nothing.
